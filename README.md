@@ -1,7 +1,7 @@
 # tool-call-anatomy
 
-Recorded tool calls, from the text that a model writes to the tools that a provider runs. The post
-that explains them will be on [emrebener.com](https://emrebener.com).
+Recorded tool calls, from the text that a model writes to the tools that a provider runs. They are
+explained in [The Anatomy of Agentic Tool Calling](https://emrebener.com/blogs/data-and-ai/ai-and-ml/the-anatomy-of-agentic-tool-calling).
 
 The tools belong to a made-up shop with 30 orders. Nothing is hidden behind an SDK: every request is one
 POST, and both sides of it are saved.
