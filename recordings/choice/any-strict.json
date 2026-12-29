@@ -1,0 +1,79 @@
+{
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 4096,
+    "thinking": {
+      "type": "disabled"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Thanks, that's all for today!"
+      }
+    ],
+    "tools": [
+      {
+        "name": "get_order",
+        "description": "Look up one order of the shop by its number. Returns a JSON object with order_id, status (processing, shipped or delivered), carrier, items, total_pence, warehouse and gift_note. Prices are in pence.",
+        "input_schema": {
+          "type": "object",
+          "properties": {
+            "order_id": {
+              "type": "string",
+              "description": "The order number, such as 1001"
+            }
+          },
+          "required": [
+            "order_id"
+          ],
+          "additionalProperties": false
+        },
+        "strict": true
+      }
+    ],
+    "tool_choice": {
+      "type": "any"
+    }
+  },
+  "status": 200,
+  "response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011CiVCVo86mTLukDLdpxhSM",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "tool_use",
+        "id": "toolu_01RpBwTdw1qsnFK72DrVnFxg",
+        "name": "get_order",
+        "input": {
+          "order_id": "<UNKNOWN>"
+        },
+        "caller": {
+          "type": "direct"
+        }
+      }
+    ],
+    "container": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 581,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 46,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

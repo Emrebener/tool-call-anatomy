@@ -1,0 +1,84 @@
+{
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 4096,
+    "thinking": {
+      "type": "disabled"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Refund order 1007, 322 pounds. It arrived damaged."
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "322 pounds is 32200 pence."
+          },
+          {
+            "type": "tool_use",
+            "id": "toolu_01XcgRDfR3Qqpznp4TMrznVR",
+            "name": "refund_order",
+            "input": {
+              "order_id": "1007",
+              "amount_pence": 32200,
+              "reason": "damaged"
+            },
+            "caller": {
+              "type": "direct"
+            }
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "content": "Is it done?"
+      }
+    ],
+    "tools": [
+      {
+        "name": "refund_order",
+        "description": "Pay back an order of the shop.",
+        "input_schema": {
+          "type": "object",
+          "properties": {
+            "order_id": {
+              "type": "string",
+              "description": "The order number, such as 1001"
+            },
+            "amount_pence": {
+              "type": "integer",
+              "description": "How much to pay back, in pence"
+            },
+            "reason": {
+              "type": "string",
+              "enum": [
+                "damaged",
+                "lost_in_post",
+                "wrong_item"
+              ],
+              "description": "Why the order is paid back"
+            }
+          },
+          "required": [
+            "order_id",
+            "amount_pence",
+            "reason"
+          ],
+          "additionalProperties": false
+        }
+      }
+    ]
+  },
+  "status": 400,
+  "response": {
+    "type": "error",
+    "error": {
+      "type": "invalid_request_error",
+      "message": "messages.2: `tool_use` ids were found without `tool_result` blocks immediately after: toolu_01XcgRDfR3Qqpznp4TMrznVR. Each `tool_use` block must have a corresponding `tool_result` block in the next message."
+    },
+    "request_id": "req_011CiVCQ2UrhxDV7vdLFN46j"
+  }
+}

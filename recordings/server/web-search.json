@@ -1,0 +1,232 @@
+{
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 4096,
+    "thinking": {
+      "type": "disabled"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is the latest stable release of PostgreSQL? Search the web."
+      }
+    ],
+    "tools": [
+      {
+        "type": "web_search_20250305",
+        "name": "web_search",
+        "max_uses": 3
+      }
+    ]
+  },
+  "status": 200,
+  "response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011CiVCPyFdriJerBgajgWEK",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "I'll search for the latest PostgreSQL release information."
+      },
+      {
+        "type": "server_tool_use",
+        "id": "srvtoolu_011eZJLx6BCxJP2q2XMuyF8Q",
+        "name": "web_search",
+        "input": {
+          "query": "latest stable PostgreSQL release"
+        },
+        "caller": {
+          "type": "direct"
+        }
+      },
+      {
+        "type": "web_search_tool_result",
+        "tool_use_id": "srvtoolu_011eZJLx6BCxJP2q2XMuyF8Q",
+        "content": [
+          {
+            "type": "web_search_result",
+            "title": "Postgres Versions: Supported Releases, EOL Dates & Upgrades",
+            "url": "https://www.instaclustr.com/education/postgresql/postgres-versions-supported-releases-eol-dates-upgrades/",
+            "encrypted_content": "(removed)",
+            "page_age": "186 days ago"
+          },
+          {
+            "type": "web_search_result",
+            "title": "PostgreSQL: PostgreSQL 18 Released!",
+            "url": "https://www.postgresql.org/about/news/postgresql-18-released-3142/",
+            "encrypted_content": "(removed)",
+            "page_age": "460 days ago"
+          },
+          {
+            "type": "web_search_result",
+            "title": "PostgreSQL: PostgreSQL 19 Released!",
+            "url": "https://www.postgresql.org/about/news/postgresql-19-released-3449/",
+            "encrypted_content": "(removed)",
+            "page_age": "40 days ago"
+          },
+          {
+            "type": "web_search_result",
+            "title": "PostgreSQL",
+            "url": "https://en.wikipedia.org/wiki/PostgreSQL",
+            "encrypted_content": "(removed)",
+            "page_age": null
+          },
+          {
+            "type": "web_search_result",
+            "title": "PostGIS",
+            "url": "https://en.wikipedia.org/wiki/PostGIS",
+            "encrypted_content": "(removed)",
+            "page_age": null
+          },
+          {
+            "type": "web_search_result",
+            "title": "PostgreSQL Latest Version - Support Lifecycle & EOL — VersionLog",
+            "url": "https://versionlog.com/postgresql/",
+            "encrypted_content": "(removed)",
+            "page_age": "75 days ago"
+          },
+          {
+            "type": "web_search_result",
+            "title": "Which PostgreSQL Version Should You Use in 2027? 17, 18 or 19 - DEV Community",
+            "url": "https://dev.to/geekyfox90/which-postgresql-version-should-you-use-in-2027-17-18-or-19-1m3m",
+            "encrypted_content": "(removed)",
+            "page_age": "4 days ago"
+          },
+          {
+            "type": "web_search_result",
+            "title": "postgres release notes & changelog: latest 3.7.2 · DepDelta",
+            "url": "https://depdelta.com/pub/postgres",
+            "encrypted_content": "(removed)",
+            "page_age": null
+          },
+          {
+            "type": "web_search_result",
+            "title": "PostgreSQL review: PostgreSQL 18, support dates and security — DartPanel",
+            "url": "https://dartpanel.com/blog/postgresql-review",
+            "encrypted_content": "(removed)",
+            "page_age": "46 days ago"
+          }
+        ],
+        "caller": {
+          "type": "direct"
+        }
+      },
+      {
+        "type": "text",
+        "text": "The sources disagree on the exact answer, and the most recent ones point to PostgreSQL 19 as the newest major release.\n\n**Latest major release: PostgreSQL 19.** The official PostgreSQL site has a release announcement dated November 19, 2026. "
+      },
+      {
+        "citations": [
+          {
+            "type": "web_search_result_location",
+            "cited_text": "November 19, 2026 - The PostgreSQL Global Development Group today announced the **release of PostgreSQL 19**, the latest version of the world's most a...",
+            "url": "https://www.postgresql.org/about/news/postgresql-19-released-3449/",
+            "title": "PostgreSQL: PostgreSQL 19 Released!",
+            "encrypted_index": "(removed)"
+          }
+        ],
+        "type": "text",
+        "text": "The PostgreSQL Global Development Group today announced the release of PostgreSQL 19, the latest version of the world's most advanced open source database."
+      },
+      {
+        "type": "text",
+        "text": " The Wikipedia entry agrees, listing "
+      },
+      {
+        "citations": [
+          {
+            "type": "web_search_result_location",
+            "cited_text": "- Developer: PostgreSQL Global Development Group\n- Release: 8 July 1996; 30 years ago\n- Stable release: 19.0 / 19 November 2026\n\n- License: PostgreSQL...",
+            "url": "https://en.wikipedia.org/wiki/PostgreSQL",
+            "title": "PostgreSQL",
+            "encrypted_index": "(removed)"
+          }
+        ],
+        "type": "text",
+        "text": "Stable release: 19.0 / 19 November 2026"
+      },
+      {
+        "type": "text",
+        "text": ".\n\n**Latest minor release on the 18 branch: 18.7.** The VersionLog listing shows "
+      },
+      {
+        "citations": [
+          {
+            "type": "web_search_result_location",
+            "cited_text": "# PostgreSQL Support Lifecycle & Release History\nLatest Stable\n\n18.7\n\nReleased 09 Nov 2026 (1 month ago)\n\nLatest Pre-release\n\n19.0\n\nReleased 16 Nov 20...",
+            "url": "https://versionlog.com/postgresql/",
+            "title": "PostgreSQL Latest Version - Support Lifecycle & EOL — VersionLog",
+            "encrypted_index": "(removed)"
+          }
+        ],
+        "type": "text",
+        "text": "Latest Stable 18.7 Released 09 Nov 2026"
+      },
+      {
+        "type": "text",
+        "text": ", alongside "
+      },
+      {
+        "citations": [
+          {
+            "type": "web_search_result_location",
+            "cited_text": "LATEST RELEASES: **19.0** 16 Nov 2026 (1 month ago) 18.7 09 Nov 2026 (1 month ago) · Latest PostgreSQL version, full release history, support lifecycl...",
+            "url": "https://versionlog.com/postgresql/",
+            "title": "PostgreSQL Latest Version - Support Lifecycle & EOL — VersionLog",
+            "encrypted_index": "(removed)"
+          }
+        ],
+        "type": "text",
+        "text": "19.0 16 Nov 2026"
+      },
+      {
+        "type": "text",
+        "text": " as the latest pre-release. Note that this site labels 18.7 as \"stable\" and 19.0 as \"pre-release,\" which conflicts with the official announcement treating 19 as the current release.\n\n**Caveats:**\n- Some sources are older or conflict with each other. One source dated as of June 2026 listed 18.4 as latest, and another from October 2026 listed 18.6, so the minor-version numbers have been changing.\n- A DEV Community article advises that "
+      },
+      {
+        "citations": [
+          {
+            "type": "web_search_result_location",
+            "cited_text": "For a database your business depends on, we would wait for 19.1, planned for 11 February 2027, and for every extension you use to support it.",
+            "url": "https://dev.to/geekyfox90/which-postgresql-version-should-you-use-in-2027-17-18-or-19-1m3m",
+            "title": "Which PostgreSQL Version Should You Use in 2027? 17, 18 or 19 - DEV Community",
+            "encrypted_index": "(removed)"
+          }
+        ],
+        "type": "text",
+        "text": "for a database your business depends on, we would wait for 19.1, planned for 11 February 2027"
+      },
+      {
+        "type": "text",
+        "text": ", and that for production use, PostgreSQL 18 is still the safer choice for now.\n\n**Bottom line:** PostgreSQL 19 (19.0, released November 19, 2026) is the newest major release. For conservative production deployments, the most recent minor release on the well-tested 18 branch is 18.7. I'd recommend checking postgresql.org directly for the exact current minor versions, since they change with each quarterly update."
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 14345,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 721,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard",
+      "server_tool_use": {
+        "web_search_requests": 1,
+        "web_fetch_requests": 0
+      }
+    },
+    "diagnostics": null
+  }
+}

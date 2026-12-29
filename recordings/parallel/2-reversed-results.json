@@ -1,0 +1,130 @@
+{
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 4096,
+    "thinking": {
+      "type": "disabled"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is the status of orders 1007, 1008 and 1009?"
+      },
+      {
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "I'll look up all three orders."
+          },
+          {
+            "type": "tool_use",
+            "id": "toolu_0146ER8fKZTpQGPfGQjwvM3a",
+            "name": "get_order",
+            "input": {
+              "order_id": "1007"
+            },
+            "caller": {
+              "type": "direct"
+            }
+          },
+          {
+            "type": "tool_use",
+            "id": "toolu_01MdmkBuPMfgf4D5VF8ieiwa",
+            "name": "get_order",
+            "input": {
+              "order_id": "1008"
+            },
+            "caller": {
+              "type": "direct"
+            }
+          },
+          {
+            "type": "tool_use",
+            "id": "toolu_011zk2pBLst4ULJK9A67HSbG",
+            "name": "get_order",
+            "input": {
+              "order_id": "1009"
+            },
+            "caller": {
+              "type": "direct"
+            }
+          }
+        ]
+      },
+      {
+        "role": "user",
+        "content": [
+          {
+            "type": "tool_result",
+            "tool_use_id": "toolu_011zk2pBLst4ULJK9A67HSbG",
+            "content": "{\"order_id\": \"1009\", \"status\": \"shipped\", \"carrier\": \"Royal Mail\", \"items\": [{\"product\": \"keyboard\", \"quantity\": 2, \"unit_price_pence\": 7900}, {\"product\": \"desk lamp\", \"quantity\": 1, \"unit_price_pence\": 3450}, {\"product\": \"pen set\", \"quantity\": 2, \"unit_price_pence\": 1200}, {\"product\": \"whiteboard\", \"quantity\": 1, \"unit_price_pence\": 5600}], \"total_pence\": 27250, \"warehouse\": \"Leeds\", \"gift_note\": \"Thank you for everything.\"}"
+          },
+          {
+            "type": "tool_result",
+            "tool_use_id": "toolu_01MdmkBuPMfgf4D5VF8ieiwa",
+            "content": "{\"order_id\": \"1008\", \"status\": \"delivered\", \"carrier\": \"Royal Mail\", \"items\": [{\"product\": \"headset\", \"quantity\": 1, \"unit_price_pence\": 6400}, {\"product\": \"footrest\", \"quantity\": 3, \"unit_price_pence\": 4200}, {\"product\": \"whiteboard\", \"quantity\": 2, \"unit_price_pence\": 5600}], \"total_pence\": 30200, \"warehouse\": \"Reading\", \"gift_note\": \"Thank you for everything.\"}"
+          },
+          {
+            "type": "tool_result",
+            "tool_use_id": "toolu_0146ER8fKZTpQGPfGQjwvM3a",
+            "content": "{\"order_id\": \"1007\", \"status\": \"shipped\", \"carrier\": \"Evri\", \"items\": [{\"product\": \"office chair\", \"quantity\": 2, \"unit_price_pence\": 14900}, {\"product\": \"pen set\", \"quantity\": 2, \"unit_price_pence\": 1200}], \"total_pence\": 32200, \"warehouse\": \"Reading\", \"gift_note\": \"Happy birthday!\"}"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "name": "get_order",
+        "description": "Look up one order of the shop by its number. Returns a JSON object with order_id, status (processing, shipped or delivered), carrier, items, total_pence, warehouse and gift_note. Prices are in pence.",
+        "input_schema": {
+          "type": "object",
+          "properties": {
+            "order_id": {
+              "type": "string",
+              "description": "The order number, such as 1001"
+            }
+          },
+          "required": [
+            "order_id"
+          ],
+          "additionalProperties": false
+        }
+      }
+    ]
+  },
+  "status": 200,
+  "response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011CiVCQ5FJHp85dC55kS7FR",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "Here are the statuses:\n\n- **Order 1007:** Shipped via Evri, from the Reading warehouse. Total £322.00.\n- **Order 1008:** Delivered via Royal Mail, from the Reading warehouse. Total £302.00.\n- **Order 1009:** Shipped via Royal Mail, from the Leeds warehouse. Total £272.50."
+      }
+    ],
+    "container": null,
+    "stop_reason": "end_turn",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1205,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 125,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "request": {
+    "model": "claude-haiku-5-5",
+    "max_tokens": 4096,
+    "thinking": {
+      "type": "disabled"
+    },
+    "messages": [
+      {
+        "role": "user",
+        "content": "Do these two at the same time, in parallel: look up order 1007, and fetch https://example.com and tell me its heading."
+      }
+    ],
+    "tools": [
+      {
+        "name": "get_order",
+        "description": "Look up one order of the shop by its number. Returns a JSON object with order_id, status (processing, shipped or delivered), carrier, items, total_pence, warehouse and gift_note. Prices are in pence.",
+        "input_schema": {
+          "type": "object",
+          "properties": {
+            "order_id": {
+              "type": "string",
+              "description": "The order number, such as 1001"
+            }
+          },
+          "required": [
+            "order_id"
+          ],
+          "additionalProperties": false
+        }
+      },
+      {
+        "type": "web_fetch_20250910",
+        "name": "web_fetch",
+        "max_uses": 2
+      }
+    ]
+  },
+  "status": 200,
+  "response": {
+    "model": "claude-haiku-5-5",
+    "id": "msg_011CiVCPyD9sDNFeyevNr85t",
+    "type": "message",
+    "role": "assistant",
+    "content": [
+      {
+        "type": "text",
+        "text": "I'll make both calls at the same time."
+      },
+      {
+        "type": "tool_use",
+        "id": "toolu_01RtEDeE9ohbLq2qYHqVdDi7",
+        "name": "get_order",
+        "input": {
+          "order_id": "1007"
+        },
+        "caller": {
+          "type": "direct"
+        }
+      },
+      {
+        "type": "server_tool_use",
+        "id": "srvtoolu_01CNe3AjnpAEwK36Vbpj3i2w",
+        "name": "web_fetch",
+        "input": {
+          "url": "https://example.com"
+        },
+        "caller": {
+          "type": "direct"
+        }
+      }
+    ],
+    "container": null,
+    "stop_reason": "tool_use",
+    "stop_sequence": null,
+    "stop_details": null,
+    "usage": {
+      "input_tokens": 1248,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "output_tokens": 113,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "service_tier": "standard",
+      "inference_geo": "global",
+      "speed": "standard"
+    },
+    "diagnostics": null
+  }
+}

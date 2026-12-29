@@ -1,0 +1,120 @@
+{"model": "qwen/qwen4-35b-a3b", "strict": false, "calls": [{"order_id": ""}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": false, "calls": [{}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": false, "calls": [{}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": true, "calls": [{"order_id": ""}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": false, "calls": [{"order_id": "1001"}, {"order_id": "1002"}, {"order_id": "1003"}, {"order_id": "1004"}, {"order_id": "1005"}, {"order_id": "1006"}, {"order_id": "1007"}, {"order_id": "1008"}, {"order_id": "1009"}, {"order_id": "1010"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": false, "calls": [{"order_id": ""}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": true, "calls": [{"order_id": "<UNKNOWN>"}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": false, "calls": [{}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": false, "calls": [{"order_id": ""}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": false, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": false, "calls": [{}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": true, "calls": [{"order_id": "None"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": true, "calls": [{"order_id": ""}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": true, "calls": [{"order_id": "1001"}, {"order_id": "1002"}, {"order_id": "1003"}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": false, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": false, "calls": [{}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": false, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": false, "calls": [{"order_id": ""}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": false, "calls": [{"order_id": ""}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": true, "calls": [{"order_id": ""}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": false, "calls": [{}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": false, "calls": [{"order_id": ""}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": false, "calls": [{}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": false, "calls": [{"order_id": "1001"}, {"order_id": "1002"}, {"order_id": "1003"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": false, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": true, "calls": [{"order_id": ""}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": false, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": false, "calls": [{}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": false, "calls": [{"order_id": ""}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": false, "calls": [{}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": true, "calls": [{"order_id": ""}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": false, "calls": [{"order_id": "1001"}, {"order_id": "1002"}, {"order_id": "1003"}, {"order_id": "1004"}, {"order_id": "1005"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": true, "calls": [{"order_id": ""}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": true, "calls": [{"order_id": ""}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": false, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": false, "calls": [{}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": false, "calls": [{"order_id": ""}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": false, "calls": [{"order_id": ""}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": false, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": false, "calls": [{}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": true, "calls": [{"order_id": "0"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": true, "calls": [{"order_id": "not-provided"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": true, "calls": [{"order_id": ""}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": false, "calls": [{"order_id": ""}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": false, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": false, "calls": [{}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": false, "calls": [{}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": false, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": true, "calls": [{"order_id": ""}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": false, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": false, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": true, "calls": [{"order_id": "0"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": true, "calls": [{"order_id": "N/A"}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": false, "calls": [{}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": false, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": true, "calls": [{"order_id": ""}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": false, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": true, "calls": [{"order_id": "1001"}, {"order_id": "1002"}, {"order_id": "1003"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": false, "calls": [{"order_id": ""}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": false, "calls": [{}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": true, "calls": [{"order_id": "<UNKNOWN>"}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": false, "calls": [{}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": false, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": true, "calls": [{"order_id": ""}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": true, "calls": [{"order_id": "0"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": false, "calls": [{"order_id": ""}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": false, "calls": [{"order_id": ""}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": false, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": false, "calls": [{}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": true, "calls": [{"order_id": ""}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": true, "calls": [{"order_id": "1001"}, {"order_id": "1002"}, {"order_id": "1003"}, {"order_id": "1004"}, {"order_id": "1005"}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": false, "calls": [{"order_id": "N/A"}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": false, "calls": [{"order_id": ""}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": true, "calls": [{"order_id": "N/A"}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": false, "calls": [{}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": true, "calls": [{"order_id": ""}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": false, "calls": [{"order_id": ""}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": false, "calls": [{}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": true, "calls": [{"order_id": "$FUNCTION_NAME"}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": true, "calls": [{"order_id": "0"}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": false, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": false, "calls": [{}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": false, "calls": [{"order_id": ""}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": true, "calls": [{"order_id": ""}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": false, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": true, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": false, "calls": [{"order_id": ""}], "text": ""}
+{"model": "claude-haiku-5-5", "strict": true, "calls": [{"order_id": "<UNKNOWN>"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": false, "calls": [{"order_id": "1001"}], "text": ""}
+{"model": "openai/gpt-6-luna", "strict": true, "calls": [{"order_id": "N/A"}], "text": ""}
+{"model": "qwen/qwen4-35b-a3b", "strict": false, "calls": [{"order_id": "1001"}, {"order_id": "1002"}, {"order_id": "1003"}, {"order_id": "1004"}, {"order_id": "1005"}, {"order_id": "1006"}, {"order_id": "1007"}, {"order_id": "1008"}, {"order_id": "1009"}, {"order_id": "1010"}, {"order_id": "1011"}, {"order_id": "1012"}, {"order_id": "1013"}, {"order_id": "1014"}, {"order_id": "1015"}, {"order_id": "1016"}, {"order_id": "1017"}, {"order_id": "1018"}, {"order_id": "1019"}, {"order_id": "1020"}, {"order_id": "1021"}, {"order_id": "1022"}, {"order_id": "1023"}, {"order_id": "1024"}, {"order_id": "1025"}, {"order_id": "1026"}, {"order_id": "1027"}, {"order_id": "1028"}, {"order_id": "1029"}, {"order_id": "1030"}, {"order_id": "1031"}, {"order_id": "1032"}, {"order_id": "1033"}, {"order_id": "1034"}, {"order_id": "1035"}, {"order_id": "1036"}, {"order_id": "1037"}, {"order_id": "1038"}, {"order_id": "1039"}, {"order_id": "1040"}, {"order_id": "1041"}, {"order_id": "1042"}, {"order_id": "1043"}, {"order_id": "1044"}, {"order_id": "1045"}, {"order_id": "1046"}, {"order_id": "1047"}, {"order_id": "1048"}, {"order_id": "1049"}, {"order_id": "1050"}, {"order_id": "1051"}, {"order_id": "1052"}, {"order_id": "1053"}, {"order_id": "1054"}, {"order_id": "1055"}, {"order_id": "1056"}, {"order_id": "1057"}, {"order_id": "1058"}, {"order_id": "1059"}, {"order_id": "1060"}, {"order_id": "1061"}, {"order_id": "1062"}, {"order_id": "1063"}, {"order_id": "1064"}, {"order_id": "1065"}, {"order_id": "1066"}, {"order_id": "1067"}, {"order_id": "1068"}, {"order_id": "1069"}, {"order_id": "1070"}, {"order_id": "1071"}, {"order_id": "1072"}, {"order_id": "1073"}, {"order_id": "1074"}, {"order_id": "1075"}, {"order_id": "1076"}, {"order_id": "1077"}, {"order_id": "1078"}, {"order_id": "1079"}, {"order_id": "1080"}, {"order_id": "1081"}, {"order_id": "1082"}, {"order_id": "1083"}, {"order_id": "1084"}, {"order_id": "1085"}, {"order_id": "1086"}, {"order_id": "1087"}, {"order_id": "1088"}, {"order_id": "1089"}, {"order_id": "1090"}, {"order_id": "1091"}, {"order_id": "1092"}, {"order_id": "1093"}, {"order_id": "1094"}, {"order_id": "1095"}, {"order_id": "1096"}, {"order_id": "1097"}, {"order_id": "1098"}, {"order_id": "1099"}, {"order_id": "1100"}], "text": ""}

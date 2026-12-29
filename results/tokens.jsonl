@@ -1,0 +1,6 @@
+{"tools": "none", "input_tokens": 9}
+{"tools": "code_execution and get_order", "input_tokens": 4181}
+{"tools": "bash", "input_tokens": 621}
+{"tools": "get_order", "input_tokens": 453}
+{"tools": "web_search", "input_tokens": 2826}
+{"tools": "code_execution", "input_tokens": 2867}
